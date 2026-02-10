@@ -1,0 +1,11 @@
+{% extends "book/base.html" %}
+{% block content %}
+  <p>posts</p>
+  	<ul>
+  {% for post in posts %}
+	  <li>{{ post }}</li> 
+  {% empty %}
+	  <li>No post have been added yet.</li>
+  {% endfor %}
+  </ul>
+{% endblock content %}
